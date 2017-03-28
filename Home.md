@@ -7,7 +7,7 @@
 - [x] say hello
 - [ ] say bye
 
-@Yogesh loves 🍺 more than a girl.
+@Bhaskar got a job 👍 
 <pre><code>&lt;div class="footer"&gt;
     &amp;copy; 2004 Foo Corporation
 &lt;/div&gt;
